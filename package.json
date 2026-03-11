@@ -1,0 +1,51 @@
+{
+    "name": "node_api",
+    "version": "1.0.0",
+    "description": "Node Js API with Squelize ORM",
+    "main": "index.js",
+    "scripts": {
+        "start": "node server",
+        ".": "nodemon server"
+    },
+    "author": "Afrographics",
+    "license": "MIT",
+    "dependencies": {
+        "axios": "^0.21.1",
+        "bcryptjs": "^2.4.3",
+        "body-parser": "^1.19.0",
+        "cheerio": "^1.0.0-rc.3",
+        "compress-images": "^1.9.9",
+        "cookie-parser": "^1.4.5",
+        "cors": "^2.8.5",
+        "date-fns": "^3.6.0",
+        "dotenv": "^16.0.3",
+        "express": "^4.19.2",
+        "express-fileupload": "^1.2.1",
+        "express-upload": "^0.1.0",
+        "firebase-admin": "^9.7.0",
+        "gifsicle": "^5.2.0",
+        "googleapis": "^131.0.0",
+        "got": "^11.0.2",
+        "jsdom": "^16.4.0",
+        "jsonwebtoken": "^8.5.1",
+        "lodash": "^4.17.20",
+        "moment": "^2.30.1",
+        "morgan": "^1.10.0",
+        "mysql": "^2.18.1",
+        "mysql2": "^2.2.5 ",
+        "node-cron": "^3.0.3",
+        "nodemailer": "^6.5.0",
+        "pngquant-bin": "^6.0.0",
+        "puppeteer": "^5.5.0",
+        "qrcode": "^1.5.4",
+        "sequelize": "^6.35.1",
+        "sharp": "^0.31.3",
+        "socket.io": "^4.5.4",
+        "twilio": "^5.0.4",
+        "typeorm": "^0.3.17",
+        "uuid": "^8.3.2"
+    },
+    "devDependencies": {
+        "nodemon": "^2.0.7"
+    }
+}
